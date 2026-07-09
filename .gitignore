@@ -1,0 +1,21 @@
+# Keil/MDK build outputs
+MDK-ARM/cj100_uncode/
+MDK-ARM/*.log
+MDK-ARM/*.lst
+MDK-ARM/*.map
+MDK-ARM/*.htm
+MDK-ARM/*.uvguix.*
+MDK-ARM/JLinkLog.txt
+
+# Altium generated history/output folders
+电路图/**/History/
+电路图/**/Project Logs*/
+电路图/**/Project Outputs*/
+电路图/**/*Project Outputs*.zip
+电路图/**/__Previews/
+
+# Common generated files
+*.bak
+*.Bak
+*.tmp
+*.log
